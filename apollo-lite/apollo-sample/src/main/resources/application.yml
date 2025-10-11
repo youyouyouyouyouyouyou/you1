@@ -1,0 +1,8 @@
+server:
+  port: 8085
+apollo:
+  lite:
+    appId: sample-app
+    cluster: default
+    namespace: application
+    configServiceUrl: http://localhost:8080
